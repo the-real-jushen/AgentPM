@@ -8,7 +8,12 @@ requires the appropriate Feishu identity and AgentPM role.
 
 > Upgrade AgentPM in the current project using releases from
 > `https://github.com/the-real-jushen/AgentPM` only. Discover the current installation
-> from this workspace's AgentPM skill and its sibling `installation.json`.
+> from this project's selected AgentPM skill and its sibling `installation.json`.
+> If `.manage/project.yaml` records `local.skill_scope: global`, use the global
+> record and preserve that selection; do not recreate a project-local copy.
+> Explain that updating this shared global skill affects all global-selected
+> projects. If a shared update was not requested, obtain approval first; do not
+> silently switch to local or claim a new runtime while retaining the old one.
 > Select the newest published Windows x64 pilot release (including prereleases,
 > excluding drafts), pin its exact tag, and read its release notes. Do not
 > downgrade or reinstall a matching version unnecessarily.
@@ -39,10 +44,14 @@ requires the appropriate Feishu identity and AgentPM role.
 Add: "Also update my managed global AgentPM skill from the same verified
 package. Do not change other project-local skill copies."
 
+To switch this project too, add: "Select global use with the verified package's
+`init --no-feishu --skill-scope global`. Review customizations and archive only
+this project's local AgentPM skill outside skill discovery; preserve all other
+project state and update stale AgentPM skill-location instructions."
+
 ## Release Access
 
 The ZIP is public; downloading it requires no App Secret or Cloudflare key.
 Public releases do not make the hosted AgentPM service anonymous: its
 identity/group/role checks still apply. Never upload project backups, personal
 invitations or credentials to this repository.
-

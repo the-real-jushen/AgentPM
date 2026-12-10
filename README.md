@@ -54,6 +54,12 @@ Use this prompt in each existing workspace:
 Skills are project-local by default. Add "Also install/update my managed global
 AgentPM skill" to opt in globally; other project-local copies stay unchanged.
 
+For a new project using the global skill, add: "Install the skill globally and
+initialize this project with `--skill-scope global`; do not create a local skill."
+The choice is remembered for later refreshes. Project `.manage` data stays local.
+For an existing project, ask to select global offline and archive only its local
+AgentPM skill after reviewing customizations; preserve all project bindings/data.
+
 ## Downloads And Safety
 
 [Releases](https://github.com/the-real-jushen/AgentPM/releases) include pilot
@@ -68,4 +74,3 @@ Executables are unsigned; checksums detect changes, not publisher identity.
 
 Agents: [installation guide](AGENTS.md). Existing users:
 [upgrade prompt](UPGRADE-PROMPT.md). Details: release notes for the selected tag.
-

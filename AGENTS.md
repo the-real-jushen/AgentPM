@@ -28,7 +28,8 @@ Never request app secrets, Cloudflare credentials or a shared teammate login.
 
 If `.manage/project.yaml` already exists, use the repository's
 `UPGRADE-PROMPT.md`, not the new-project flow. Discover the old runtime via the
-installed skill's sibling `installation.json`. Stop writers; privately back up
+selected skill's sibling `installation.json` (global when local.skill_scope is
+global). Stop writers; privately back up
 `.manage` and the local skill. Use only documented `init --no-feishu` refresh.
 Preserve identity, transport/profile, project/group/resources, drafts, report
 checkpoints and handover state. No remote initialization, role/sharing changes,
@@ -52,7 +53,10 @@ members do not claim leadership. An owner/admin can explicitly request the
 first lead claim; conflicts do not authorize replacement. Group IDs are not
 hardcoded in the software, but membership/registration/native access still apply.
 
-Local init installs the workspace skill; it does not initialize online resources.
+Local init installs the workspace skill by default; it does not initialize online resources.
+For a requested global install, verify/install the managed global skill first,
+then pass `--skill-scope global` to init. This creates no workspace copy and
+records the preference so future offline refreshes also create no local copy.
 Only a verified claimed lead can separately preview and approve remote setup.
 Never add bots, invite users, alter sharing, publish content or start a daemon
 as an unrequested side effect of installing software.
@@ -64,8 +68,15 @@ authorizes `skill install --global` (or a managed `--replace` update). Other
 project-local skills remain pinned. Reopen the agent session if discovery is
 stale. Do not persistently change PATH or install another global runtime.
 
+When asked to switch an existing project to global use, preserve its project,
+identity/transport, resources, drafts and checkpoints. Select global with the
+new package's `init WORKSPACE --no-feishu --skill-scope global --json`. Existing
+local copies are left untouched; only after requested removal and review of
+customizations archive `.agents/skills/agentpm` outside skill discovery. Do not
+delete `.agents`, `.manage`, other skills or the old software package. Update
+only obsolete AgentPM skill-location references in project instructions.
+
 Report release/version, permanent executable path, installed skill path and
 verified role/binding. Clearly distinguish installation from successful login
 and remote setup. Current hosted pilot does not sync history/tasks/decisions
 or publish reports. Do not use raw APIs or direct-login fallbacks to bypass it.
-

@@ -58,6 +58,10 @@ For a requested global install, verify/install the managed global skill first,
 then pass `--skill-scope global` to init. This creates no workspace copy and
 records the preference so future offline refreshes also create no local copy.
 Only a verified claimed lead can separately preview and approve remote setup.
+Version 0.27.2 includes `resources reconcile-permissions` and
+`reconcile-grouping`. Read the bundled collaboration reference for existing
+uncertain setup recovery. Keep the original journal/IDs; never create a new
+tree to bypass an old failure. Software upgrade alone does not resume it.
 Never add bots, invite users, alter sharing, publish content or start a daemon
 as an unrequested side effect of installing software.
 

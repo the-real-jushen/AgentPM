@@ -6,6 +6,11 @@ publish tasks/design decisions; members prepare concise progress reports.
 **Windows x64 pilot.** This repository contains installation instructions and
 release downloads, not the application source.
 
+Version 0.27.2 includes general project folder/Kanban setup recovery, a longer
+request timeout and updated skills for every eligible project group. It is not
+a project-specific patch. Update a managed global skill once for all projects
+already configured to use it; project-local copies need their own refresh.
+
 ## Install With Your Agent
 
 Open your existing project folder in your agent and paste:

@@ -6,9 +6,9 @@ publish tasks/design decisions; members prepare concise progress reports.
 **Windows x64 pilot.** This repository contains installation instructions and
 release downloads, not the application source.
 
-Version 0.27.2 includes general project folder/Kanban setup recovery, a longer
-request timeout and updated skills for every eligible project group. It is not
-a project-specific patch. Update a managed global skill once for all projects
+Version 0.28.0 adds normal group conversation, @member/@everyone, live history
+and selected-file/ZIP uploads for every verified member. Explicit requests need
+no second approval ceremony. Update a managed global skill once for all projects
 already configured to use it; project-local copies need their own refresh.
 
 ## Install With Your Agent
@@ -39,13 +39,15 @@ one or several Git repositories. Software is public; project access is not.
 | Lead/deputy | "Draft tasks with assignees, deadlines and acceptance criteria." |
 | Lead/deputy | "Extract a design decision. Show me before publishing." |
 | Member | "Draft my progress report with a short TL;DR." |
+| Everyone | "Read the group, reply and @ these people, or upload this file." |
 
 Published project resources stay together in one project folder. Native Feishu
 bot admission and file permissions still apply, including in external groups.
 Deputies cannot appoint other deputies. New remote writes require review.
 
-**Pilot limits:** hosted chat/task/design synchronization and report publication
-are not available yet. Reports can be drafted locally and posted manually.
+**Pilot limits:** legacy task/design synchronization and report publication
+are not available yet. Live group reads are available through `chat read`.
+Reports can be drafted locally and posted manually.
 Existing direct-login projects keep their existing workflow during upgrades.
 
 ## Upgrade Any Project

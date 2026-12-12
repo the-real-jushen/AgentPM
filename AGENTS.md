@@ -58,6 +58,10 @@ For a requested global install, verify/install the managed global skill first,
 then pass `--skill-scope global` to init. This creates no workspace copy and
 records the preference so future offline refreshes also create no local copy.
 Only a verified claimed lead can separately preview and approve remote setup.
+Version 0.28 includes ordinary `chat read/message/send/status` and
+`files upload/status` for all authenticated group members. Follow the bundled
+conversation reference. Explicit sends/uploads need no extra preview token.
+Native group/Feishu permissions remain required, including native @everyone rules.
 Version 0.27.2 includes `resources reconcile-permissions` and
 `reconcile-grouping`. Read the bundled collaboration reference for existing
 uncertain setup recovery. Keep the original journal/IDs; never create a new
@@ -82,5 +86,6 @@ only obsolete AgentPM skill-location references in project instructions.
 
 Report release/version, permanent executable path, installed skill path and
 verified role/binding. Clearly distinguish installation from successful login
-and remote setup. Current hosted pilot does not sync history/tasks/decisions
-or publish reports. Do not use raw APIs or direct-login fallbacks to bypass it.
+and remote setup. Live history reads are supported, but the current hosted
+pilot does not sync the legacy task/decision cache or publish reports. Do not
+use raw APIs or direct-login fallbacks to bypass it.

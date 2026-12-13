@@ -6,6 +6,7 @@ publish tasks/design decisions; members prepare concise progress reports.
 **Windows x64 pilot.** This repository contains installation instructions and
 release downloads, not the application source.
 
+Version 0.28.1 adds renewable internal sign-in and small-file upload diagnostics.
 Version 0.28.0 adds normal group conversation, @member/@everyone, live history
 and selected-file/ZIP uploads for every verified member. Explicit requests need
 no second approval ceremony. Update a managed global skill once for all projects
@@ -81,3 +82,5 @@ Executables are unsigned; checksums detect changes, not publisher identity.
 
 Agents: [installation guide](AGENTS.md). Existing users:
 [upgrade prompt](UPGRADE-PROMPT.md). Details: release notes for the selected tag.
+
+See release-notes/v0.28.1.md for verification limits. Live token renewal and a successful real file upload remain unverified.
